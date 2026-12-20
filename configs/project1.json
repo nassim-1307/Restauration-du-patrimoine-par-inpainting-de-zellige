@@ -1,0 +1,44 @@
+{
+  "dataset": {
+    "name": "Moroccan Zellige",
+    "source_url": "https://www.kaggle.com/datasets/anassiguedmi/moroccan-zellige",
+    "raw_dir": "archive/moroccan-zellige",
+    "processed_dir": "data/processed",
+    "image_size": 128,
+    "max_images": 1500,
+    "split": [0.7, 0.15, 0.15],
+    "seed": 42
+  },
+  "masks": {
+    "types": ["carre", "irregulier", "central"],
+    "ratios": [0.1, 0.2, 0.4],
+    "test_seed": 123,
+    "test_dir": "data/masks_test"
+  },
+  "gan": {
+    "epochs": 21,
+    "batch_size": 8,
+    "base_channels": 64,
+    "lambda_l1": 30
+  },
+  "vqvae": {
+    "epochs": 40,
+    "batch_size": 8,
+    "encoding_batch_size": 8,
+    "codebook_size": 512,
+    "embedding_dim": 64,
+    "channels": 128
+  },
+  "pixelcnn": {
+    "epochs": 40,
+    "batch_size": 8,
+    "validation_batch_size": 8,
+    "channels": 128,
+    "layers": 12
+  },
+  "resources": {
+    "max_vram_gib": 12,
+    "measure_peak_vram": true,
+    "evaluation_batch_size": 4
+  }
+}
