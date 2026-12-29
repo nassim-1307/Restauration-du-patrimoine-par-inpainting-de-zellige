@@ -1,0 +1,41 @@
+{
+  "timestamp_utc": "2026-12-27T13:49:41.148774+00:00",
+  "python": "3.13.1",
+  "torch": "2.11.0+cu128",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "total_vram_gib": 4.0,
+  "max_vram_limit_gib": 12,
+  "split": {
+    "train": 1030,
+    "val": 220,
+    "test": 222,
+    "total": 1472
+  },
+  "gan": {
+    "epochs": 35,
+    "best_epoch": 31,
+    "best_val_lpips": 0.1616,
+    "peak_vram_gib": 0.483,
+    "train_seconds": 523.4,
+    "base_channels": 64,
+    "lambda_l1": 20.0,
+    "lambda_lpips": 5.0
+  },
+  "vqvae_pixelcnn": {
+    "vqvae_epochs": 50,
+    "vqvae_channels": 128,
+    "vqvae_peak_vram_gib": 0.172,
+    "vqvae_train_seconds": 306.5,
+    "vqvae_recon_psnr_db": 20.67,
+    "vqvae_recon_ssim": 0.818,
+    "pixelcnn_max_epochs": 30,
+    "pixelcnn_epochs_run": 23,
+    "pixelcnn_best_epoch": 18,
+    "pixelcnn_best_val_loss": 4.9087,
+    "pixelcnn_peak_vram_gib": 0.335,
+    "pixelcnn_train_seconds": 1061.0,
+    "temperature": 0.75,
+    "top_k": 50,
+    "diversity_lpips_mean_40": 0.2223
+  }
+}

@@ -1,26 +1,31 @@
 # Éthique, patrimoine et limites
 
-Ce système génère des propositions visuelles à partir du contexte local d'une
-image. Il ne retrouve pas automatiquement la vérité historique d'une partie
-manquante. Les sorties doivent être identifiées comme générées et ne doivent
-pas être présentées comme des restaurations authentiques sans validation par
-des spécialistes.
+Ce système génère des propositions visuelles synthétiques à partir du contexte
+local d'une image. Il ne retrouve pas la vérité historique d'une partie
+manquante. Toutes les sorties doivent être identifiées comme **synthétiques**
+et ne doivent jamais être présentées comme des restaurations authentiques sans
+validation par des spécialistes du patrimoine.
 
-Le jeu Moroccan Zellige est attribué au créateur indiqué sur la page Kaggle.
-La page annonce ODbL pour la base et DbCL pour le contenu; la fiche indique
-toutefois le créateur du jeu, pas les photographes ou auteurs individuels de
-chaque image. Cette provenance est donc documentée au niveau de la collection,
-pas vérifiée image par image. Avant redistribution publique, relire les
-conditions des deux licences et, si nécessaire, demander confirmation au
-déposant ou remplacer les images dont l'origine reste incertaine.
+## Provenance et licences
 
-Le jeu peut surreprésenter certains styles, couleurs et motifs. Une mesure
-automatique élevée ne garantit ni la qualité artisanale, ni le respect du
-contexte culturel. Les images téléversées dans la démo sont traitées localement
-par le code; ne pas téléverser d'image confidentielle ou soumise à des droits
-sans autorisation.
+Le jeu *Moroccan Zellige* est attribué à Anass Iguedmi sur Kaggle, qui déclare
+**ODbL 1.0** pour la base et **DbCL 1.0** pour le contenu. Toutefois :
+- la fiche ne documente pas les photographes ou auteurs individuels de chaque
+  image ;
+- le dossier `false` (577 images sur 1 560) inclut des carreaux décoratifs non
+  zellige dont certaines images comportent des filigranes visibles (ex. `123RF`).
 
-Les scores comparés dans ce projet sont le PSNR global, le PSNR de la région
-masquée et le SSIM global. Ils mesurent une similarité avec une image de
-référence masquée artificiellement. Ils ne mesurent pas la valeur patrimoniale,
-l'authenticité ou l'acceptabilité d'une restauration.
+Aucune image brute n'est donc republiée dans Git. Avant toute diffusion publique,
+il convient de filtrer strictement les sources autorisées (par ex. Wikimedia
+Commons avec auteur, URL et licence individuelle vérifiés dans un CSV).
+
+## Biais et limites des métriques
+
+Le jeu peut surreprésenter certains styles, couleurs et symétries. Les scores
+automatiques (PSNR global, PSNR zone manquante, SSIM et LPIPS) mesurent une
+similarité avec une image de référence masquée artificiellement : ils ne
+mesurent ni l'authenticité historique, ni la qualité artisanale, ni
+l'acceptabilité culturelle d'une proposition.
+
+Les images téléversées dans la démo Streamlit sont traitées localement ; ne pas
+y importer de contenu confidentiel ou protégé sans autorisation.

@@ -1,6 +1,11 @@
+torch
+torchvision
 numpy
 pandas
-Pillow
-opencv-python
 scikit-image
+opencv-python
+lpips
+matplotlib
+Pillow
 streamlit
+python-docx

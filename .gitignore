@@ -7,12 +7,23 @@ venv/
 
 # Local data and downloaded source archives
 archive/
+data/raw/
 data/processed/
 data/masks_test/
 *.rar
 *.zip
 
 # Trained weights are stored outside version control
+*.pt
+*.pth
+*.ckpt
 results/*.pt
 results/*.pth
 results/*.ckpt
+
+*.zip
+*.rar
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env

@@ -7,7 +7,9 @@
     "image_size": 128,
     "max_images": 1500,
     "split": [0.7, 0.15, 0.15],
-    "seed": 42
+    "seed": 42,
+    "dedup_exact": true,
+    "dedup_phash_threshold": 5
   },
   "masks": {
     "types": ["carre", "irregulier", "central"],
@@ -16,25 +18,41 @@
     "test_dir": "data/masks_test"
   },
   "gan": {
-    "epochs": 21,
+    "epochs": 35,
     "batch_size": 8,
     "base_channels": 64,
-    "lambda_l1": 30
+    "lr": 0.0002,
+    "lambda_l1": 20,
+    "lambda_lpips": 5,
+    "lambda_adv": 1,
+    "validation_every": 1,
+    "noise_dropout": 0.1
   },
   "vqvae": {
-    "epochs": 40,
+    "epochs": 50,
     "batch_size": 8,
     "encoding_batch_size": 8,
     "codebook_size": 512,
     "embedding_dim": 64,
-    "channels": 128
+    "channels": 128,
+    "lr": 0.0002,
+    "lambda_l1": 2,
+    "lambda_lpips": 1,
+    "target_reconstruction_psnr": 26,
+    "top_k": 50,
+    "temperature": 0.75
   },
   "pixelcnn": {
-    "epochs": 40,
+    "epochs": 30,
     "batch_size": 8,
     "validation_batch_size": 8,
     "channels": 128,
-    "layers": 12
+    "layers": 12,
+    "lr": 0.0003,
+    "dropout": 0.1,
+    "patience": 5,
+    "temperature": 0.75,
+    "top_k": 50
   },
   "resources": {
     "max_vram_gib": 12,
